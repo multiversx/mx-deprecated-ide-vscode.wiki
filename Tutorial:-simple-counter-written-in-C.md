@@ -59,9 +59,13 @@ On **Debug** tab, click on **Deploy**. A form opens. Fill in, then confirm.
 
 On **Debug** tab, click on **Run**. A form opens. Fill in, then confirm.
 
+![Run](images/Tutorial_simple-counter-written-in-C/run.png)
+
 #### Watch a variable on node-debug: `get()`
 
 On **Debug** tab, click **Watch variables**. Fill in, then confirm.
+
+![Watch](images/Tutorial_simple-counter-written-in-C/watch.png)
 
 Then, click on **Refresh watched variables**. The new value of the counter should be displayed.
 
