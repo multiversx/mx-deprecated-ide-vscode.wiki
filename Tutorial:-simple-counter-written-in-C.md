@@ -53,6 +53,8 @@ Hit `Ctrl+Shift+P`, then run **Elrond - Open IDE**. A webview opens.
 
 On **Debug** tab, click on **Deploy**. A form opens. Fill in, then confirm.
 
+![Deploy](images/Tutorial_simple-counter-written-in-C/deploy.png)
+
 #### Execute a function on node-debug: `increment()`
 
 On **Debug** tab, click on **Run**. A form opens. Fill in, then confirm.
