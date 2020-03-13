@@ -11,6 +11,7 @@
 $ mkdir myworkspace && cd myworkspace
 $ erdpy templates
 $ erdpy new --template="adder" adder
+$ cd adder
 $ code .
 ```
 
