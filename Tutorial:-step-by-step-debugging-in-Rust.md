@@ -5,25 +5,18 @@
 
 ## Steps
 
-#### Prepare and open workspace
+#### Create a new project based on a template
 
 ```
 $ mkdir myworkspace && cd myworkspace
+$ erdpy templates
+$ erdpy new --template="adder" adder
 $ code .
 ```
 
 VS Code is now open.
 
-#### Create a new project based on a template
-
-In a VS Code terminal, issue the following:
-
-```
-$ erdpy templates
-$ erdpy new --template="simple-counter" mycounter
-```
-
-The first command lists the available templates, while the second creates a new project called `mycounter` in the current workspace.
+The command `erdpy templates` lists the available templates, while the next one creates a new project called `adder` in the current workspace.
 
 #### Build smart contract
 
