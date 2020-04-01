@@ -1,6 +1,1 @@
-Welcome to the elrond-ide-vscode wiki!
-
-## Getting started
-
-* [[Tutorial: Simple counter, written in C|Tutorial:-simple-counter-written-in-C]]
-* [[Tutorial: Step by step debugging in Rust|Tutorial:-step-by-step-debugging-in-Rust]]
+## Go to [**erdpy wiki**](https://github.com/ElrondNetwork/erdpy/wiki).
